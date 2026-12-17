@@ -17,15 +17,15 @@ const PAGES = {
     file: "index.html",
     type: "WebPage",
     datePublished: "2026-11-17",
-    dateModified: "2026-11-17",
-    version: "1.0",
+    dateModified: "2026-12-17",
+    version: "1.1",
   },
   "/manifesto": {
     file: "manifesto.html",
     type: "Article",
     datePublished: "2026-02-25",
-    dateModified: "2026-11-18",
-    version: "2.1",
+    dateModified: "2026-12-17",
+    version: "2.2",
   },
 };
 

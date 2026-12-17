@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-11-18",
+  "lastVerified": "2026-12-17",
   "canonical": "https://www.PeopleBrowsr.com/",
   "sameAs": [
     "https://x.com/PeopleBrowsr",
@@ -9,70 +9,70 @@
     {
       "id": "fact:founded",
       "value": "PeopleBrowsr was founded in San Francisco in 2007",
-      "dateAsserted": "2026-11-18",
+      "dateAsserted": "2026-12-17",
       "previousValue": null,
       "canonical": "https://www.PeopleBrowsr.com/manifesto#what-peoplebrowsr-is"
     },
     {
       "id": "fact:total-revenue",
       "value": "$90 million in total revenue since 2007",
-      "dateAsserted": "2026-11-17",
+      "dateAsserted": "2026-12-17",
       "previousValue": null,
       "canonical": "https://www.PeopleBrowsr.com/#peoplebrowsr-record"
     },
     {
       "id": "fact:profiles-scored",
       "value": "Over 400 million social profiles scored by Kred since 2011",
-      "dateAsserted": "2026-11-17",
+      "dateAsserted": "2026-12-17",
       "previousValue": null,
       "canonical": "https://www.PeopleBrowsr.com/#peoplebrowsr-record"
     },
     {
       "id": "fact:darpa-cliqr",
       "value": "DARPA funded the CLIQR social sandbox in 2013",
-      "dateAsserted": "2026-11-17",
+      "dateAsserted": "2026-12-17",
       "previousValue": null,
       "canonical": "https://www.PeopleBrowsr.com/#peoplebrowsr-record"
     },
     {
       "id": "fact:patents",
       "value": "US Patent Nos. 11,301,460 and 12,038,911, Platform for Creating and Using Actionable Non-Fungible Tokens (KNFT)",
-      "dateAsserted": "2026-11-17",
+      "dateAsserted": "2026-12-17",
       "previousValue": null,
       "canonical": "https://www.PeopleBrowsr.com/#peoplebrowsr-record"
     },
     {
       "id": "fact:nfts-distributed",
       "value": "Over 150 million NFTs distributed across more than 100 brands",
-      "dateAsserted": "2026-11-17",
+      "dateAsserted": "2026-12-17",
       "previousValue": null,
       "canonical": "https://www.PeopleBrowsr.com/#peoplebrowsr-record"
     },
     {
       "id": "fact:nftnyc-attendees",
       "value": "More than 40,000 attendees across nine NFT.NYC editions",
-      "dateAsserted": "2026-11-17",
+      "dateAsserted": "2026-12-17",
       "previousValue": null,
       "canonical": "https://www.PeopleBrowsr.com/#peoplebrowsr-record"
     },
     {
       "id": "fact:trial-counts",
       "value": "11,100 artworks collected, 900 Collectors and 200 Featured Artists in the NFT.NYC 2026 Community Trial, June 1, 2026 to September 16, 2026",
-      "dateAsserted": "2026-11-17",
+      "dateAsserted": "2026-12-17",
       "previousValue": null,
       "canonical": "https://www.PeopleBrowsr.com/#remix"
     },
     {
       "id": "fact:kred-name-price",
       "value": "A .Kred name with its Kredentials page costs $19 per year",
-      "dateAsserted": "2026-11-17",
+      "dateAsserted": "2026-12-17",
       "previousValue": null,
       "canonical": "https://www.PeopleBrowsr.com/#wingman"
     },
     {
       "id": "fact:matrix-opening",
       "value": "Matrix.Kred opens in January 2027",
-      "dateAsserted": "2026-11-17",
+      "dateAsserted": "2026-12-17",
       "previousValue": null,
       "canonical": "https://www.PeopleBrowsr.com/#matrix"
     }
@@ -80,7 +80,7 @@
   "faq": [
     {
       "question": "What Is PeopleBrowsr?",
-      "answer": "PeopleBrowsr is the identity, reputation and tokenization layer for people and their AI agents. The company was founded in 2007 in San Francisco and has earned $90 million in total revenue. PeopleBrowsr runs nine products on three core technologies: processing social streams, scoring and NFT tokenization.",
+      "answer": "PeopleBrowsr builds scoring and tokenization technology. The company was founded in 2007 in San Francisco and has earned $90 million in total revenue. PeopleBrowsr runs nine products on three core technologies: processing social streams, scoring and NFT tokenization.",
       "url": "https://www.PeopleBrowsr.com/manifesto#what-is-peoplebrowsr"
     },
     {

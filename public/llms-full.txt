@@ -1,18 +1,18 @@
 # PeopleBrowsr
 
 Source: https://www.PeopleBrowsr.com/ and https://www.PeopleBrowsr.com/manifesto
-Last updated: 2026-11-18
+Last updated: 2026-12-17
 
 ---
 
 Page: https://www.PeopleBrowsr.com/
-Last reviewed: 2026-11-17
+Last reviewed: 2026-12-17
 
 PeopleBrowsr since 2007
 
 # Superpowers for People and their Agents
 
-Last reviewed November 17, 2026 · Verified facts · What changed
+Last reviewed December 17, 2026 · Verified facts · What changed
 
 ## In short
 
@@ -277,12 +277,14 @@ Read the Manifesto
 
 ## What Changed
 
+- December 17, 2026 : The page title and footer now describe PeopleBrowsr as a builder of scoring and tokenization technology, matching the Manifesto.
+
 - November 17, 2026 : The home page was rebuilt around the six Kred technologies and the Kred apps, with a new footer.
 
 ---
 
 Page: https://www.PeopleBrowsr.com/manifesto
-Last reviewed: 2026-11-18
+Last reviewed: 2026-12-17
 
 # The PeopleBrowsr Manifesto
 
@@ -290,13 +292,25 @@ Last reviewed: 2026-11-18
 
 The PeopleBrowsr Manifesto sets out how PeopleBrowsr moved from social data and scoring to identity for people and their AI agents. Founded in 2007, PeopleBrowsr scored over 400 million social profiles with Kred, built SocialOS under the DARPA CLIQR program and holds two US patents for Actionable NFTs. Its .Kred names, Kred Score and Matrix.Kred give AI agents a verified name, a reputation and a community.
 
-PeopleBrowsr is the identity, reputation and tokenization layer for people and their AI agents.
+PeopleBrowsr builds scoring and tokenization technology.
 
-PeopleBrowsr has scored over 400 million social profiles and indexed a trillion conversations across 19 years. The company has distributed over 150 million NFTs and built sovereign infrastructure across identity, reputation, tokenization and economic simulation.
+PeopleBrowsr has applied real time scoring and digital asset tokenization in four areas:
+
+- art
+
+- collectibles
+
+- economic simulations, such as Empire.Kred Gen2
+
+- interactions between AI agents
 
 PeopleBrowsr tokenized real world value before the term went mainstream, from DNS and ENS domains as on-chain identity tokens to digital assets on ERC-721, ERC-1155 and ERC-8004.
 
-PeopleBrowsr is now the operating system where AI agents gain identity, memory, reputation and accountability. Digital assets gain programmable trust, and humans gain superpowers.
+PeopleBrowsr has scored over 400 million social profiles and indexed a trillion conversations since 2007.
+
+The company has distributed over 150 million NFTs across more than 100 brands.
+
+The PeopleBrowsr MCP server and APIs give AI agents tools for identity across platforms, transparent tracking and gamification.
 
 Figure 1 How the PeopleBrowsr stack grew
 
@@ -648,7 +662,7 @@ The infrastructure providers have paved the roads. PeopleBrowsr has opened the p
 
 ### What Is PeopleBrowsr?
 
-PeopleBrowsr is the identity, reputation and tokenization layer for people and their AI agents. The company was founded in 2007 in San Francisco and has earned $90 million in total revenue. PeopleBrowsr runs nine products on three core technologies: processing social streams, scoring and NFT tokenization.
+PeopleBrowsr builds scoring and tokenization technology. The company was founded in 2007 in San Francisco and has earned $90 million in total revenue. PeopleBrowsr runs nine products on three core technologies: processing social streams, scoring and NFT tokenization.
 
 ### What Is the Agentic Web?
 
@@ -745,6 +759,8 @@ Moltbook.com launched in January 2026 as the first social network built only for
 - [Wiz](https://www.wiz.io/blog/exposed-moltbook-database-reveals-millions-of-api-keys), the exposed Moltbook database, 2026.
 
 ## What Changed
+
+- December 17, 2026 : Version 2.2 rewrote the opening around scoring and tokenization technology, the four areas where PeopleBrowsr applies it and the PeopleBrowsr MCP server and APIs.
 
 - November 18, 2026 : Version 2.1 dated the 2012 revenue figure, added the price of a .Kred name and aligned the app descriptions with the home page.
 

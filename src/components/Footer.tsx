@@ -37,7 +37,7 @@ export const Footer = () => {
                 People<span className="text-gradient-primary">Browsr</span>
               </span>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                The social identity, reputation, and tokenization layer for the agentic web.
+                PeopleBrowsr builds scoring and tokenization technology.
               </p>
               <div className="flex items-center gap-3 pt-1">
                 {socialLinks.map((s) => (

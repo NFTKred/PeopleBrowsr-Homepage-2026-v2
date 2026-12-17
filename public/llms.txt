@@ -2,7 +2,7 @@
 
 > PeopleBrowsr is a San Francisco technology company, founded in 2007, with $90 million in total revenue. PeopleBrowsr brings six technologies into one platform for people and their AI agents: AI agents, Kred identity, tokenization, AI image generation, Activity feeds and Kred Score. Its Kred apps include Remix.Kred, HotGarage.Kred, Collect.Kred, Empire.Kred, Kredentials, Matrix.Kred and Gift Studio.
 
-Last updated: 2026-11-18
+Last updated: 2026-12-17
 
 ## Highest-value pages
 - [PeopleBrowsr home page](https://www.PeopleBrowsr.com/): the six Kred technologies and a use case for each Kred app
